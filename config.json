@@ -1,0 +1,82 @@
+{
+  "personalInfo": {
+    "name": "Your Name",
+    "title": "Full Stack Developer",
+    "email": "your.email@example.com",
+    "phone": "+1 234 567 8900",
+    "location": "City, Country",
+    "bio": "Passionate developer with expertise in modern web technologies. Love building beautiful and functional applications.",
+    "avatar": "path/to/your/avatar.jpg"
+  },
+  "social": {
+    "github": "https://github.com/yourusername",
+    "linkedin": "https://linkedin.com/in/yourusername",
+    "twitter": "https://twitter.com/yourusername",
+    "website": "https://yourwebsite.com"
+  },
+  "skills": [
+    {
+      "name": "Frontend Development",
+      "icon": "fa-code",
+      "description": "HTML, CSS, JavaScript, React, Vue.js",
+      "level": 90
+    },
+    {
+      "name": "Backend Development",
+      "icon": "fa-server",
+      "description": "Node.js, Python, Django, FastAPI",
+      "level": 85
+    },
+    {
+      "name": "Database",
+      "icon": "fa-database",
+      "description": "PostgreSQL, MongoDB, Redis",
+      "level": 80
+    },
+    {
+      "name": "DevOps",
+      "icon": "fa-cogs",
+      "description": "Docker, Kubernetes, CI/CD, AWS",
+      "level": 75
+    }
+  ],
+  "experience": [
+    {
+      "period": "2022 - Present",
+      "title": "Senior Developer",
+      "company": "Tech Company",
+      "description": "Lead developer for multiple high-traffic web applications",
+      "technologies": ["React", "Node.js", "AWS"]
+    },
+    {
+      "period": "2020 - 2022",
+      "title": "Full Stack Developer",
+      "company": "Startup Inc",
+      "description": "Built and maintained e-commerce platform",
+      "technologies": ["Vue.js", "Python", "PostgreSQL"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "E-Commerce Platform",
+      "description": "Full-featured online shopping platform with payment integration",
+      "image": "path/to/project1.jpg",
+      "tags": ["React", "Node.js", "Stripe"],
+      "demoUrl": "https://demo.example.com",
+      "githubUrl": "https://github.com/yourusername/project1"
+    },
+    {
+      "name": "Task Management App",
+      "description": "Collaborative task management with real-time updates",
+      "image": "path/to/project2.jpg",
+      "tags": ["Vue.js", "Firebase", "PWA"],
+      "demoUrl": "https://demo.example.com",
+      "githubUrl": "https://github.com/yourusername/project2"
+    }
+  ],
+  "theme": {
+    "primaryColor": "#6366f1",
+    "secondaryColor": "#8b5cf6",
+    "accentColor": "#ec4899"
+  }
+}
