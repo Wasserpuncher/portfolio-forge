@@ -129,15 +129,7 @@ if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
         e.preventDefault();
         
-        const formData = new FormData(contactForm);
-        const data = Object.fromEntries(formData);
-        
-        // Here you would typically send the data to a server
-        console.log('Form submitted:', data);
-        
-        // Show success message
-        alert('Thank you for your message! This is a demo form.');
-        contactForm.reset();
+        alert('This demo does not send messages. Your text is still in the form.');
     });
 }
 
